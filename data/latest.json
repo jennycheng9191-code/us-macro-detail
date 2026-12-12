@@ -1,8 +1,8 @@
 {
- "build_time": "2026-12-10 18:51",
+ "build_time": "2026-12-12 18:19",
  "summary": {
-  "green": 57,
-  "yellow": 11,
+  "green": 67,
+  "yellow": 1,
   "gray": 0
  },
  "indicators": {
@@ -19,7 +19,7 @@
      "value_fmt": "4.3%",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -138,7 +138,7 @@
      "value_fmt": "+2.8pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -257,7 +257,7 @@
      "value_fmt": "+1.0pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -376,7 +376,7 @@
      "value_fmt": "+0.3pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -495,7 +495,7 @@
      "value_fmt": "+0.7pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -614,7 +614,7 @@
      "value_fmt": "+1.8pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -733,7 +733,7 @@
      "value_fmt": "+3.7pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -852,7 +852,7 @@
      "value_fmt": "-3.2pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -971,7 +971,7 @@
      "value_fmt": "+1.0pp",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": 71,
+     "age_days": 73,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -1095,17 +1095,13 @@
    "items": {
     "cpi_headline": {
      "name": "總CPI",
-     "value": 3.737684729064039,
+     "value": 3.6770105083888227,
      "value_fmt": "3.7%",
-     "asof": "2026-09-01",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 2.440633031069983
-      },
       {
        "date": "2024-10-01",
        "value": 2.597904904914672
@@ -1197,17 +1193,19 @@
       {
        "date": "2026-09-01",
        "value": 3.737684729064039
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.6770105083888227
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.3502845690429357
+      "mom": -0.08296886297098904
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "年增 3.7%，高於2%目標 1.7pp；位於近 24 期的第 92 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "年增 3.7%，高於2%目標 1.7pp；位於近 24 期的第 88 百分位",
      "source_label": "BLS API CUUR0000SA0",
      "unit": "%",
      "decimals": null,
@@ -1218,17 +1216,13 @@
     },
     "cpi_core": {
      "name": "核心CPI（排除食品能源）",
-     "value": 2.5643583511686607,
-     "value_fmt": "2.6%",
-     "asof": "2026-09-01",
+     "value": 2.888098660815608,
+     "value_fmt": "2.9%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 3.3112731929077155
-      },
       {
        "date": "2024-10-01",
        "value": 3.332905131993069
@@ -1320,17 +1314,19 @@
       {
        "date": "2026-09-01",
        "value": 2.5643583511686607
+      },
+      {
+       "date": "2026-11-01",
+       "value": 2.888098660815608
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.2962560785609636
+      "mom": 0.24477787584584743
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "年增 2.6%，高於2%目標 0.6pp；位於近 24 期的第 21 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "年增 2.9%，高於2%目標 0.9pp；位於近 24 期的第 62 百分位",
      "source_label": "BLS API CUUR0000SA0L1E",
      "unit": "%",
      "decimals": null,
@@ -1341,17 +1337,13 @@
     },
     "cpi_food": {
      "name": "食品飲料",
-     "value": 2.393371566734004,
-     "value_fmt": "2.4%",
-     "asof": "2026-09-01",
+     "value": 3.246160281373167,
+     "value_fmt": "3.2%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 2.225224805479198
-      },
       {
        "date": "2024-10-01",
        "value": 2.1235820082231127
@@ -1443,17 +1435,21 @@
       {
        "date": "2026-09-01",
        "value": 2.393371566734004
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.246160281373167
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.44721276730537163
+      "mom": 0.48249071857575654
      },
      "status": "yellow",
      "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
+      "關卡2：單期變動 0.85 超過歷史波動的 3 倍（0.72）"
      ],
-     "note": "連續 5 期走降、位於近 24 期的第 21 百分位",
+     "note": "創近 24 期新高",
      "source_label": "BLS API CUSR0000SAF",
      "unit": "%",
      "decimals": null,
@@ -1464,17 +1460,13 @@
     },
     "cpi_energy": {
      "name": "能源",
-     "value": 20.35411471321695,
-     "value_fmt": "20.4%",
-     "asof": "2026-09-01",
+     "value": 14.067198785868861,
+     "value_fmt": "14.1%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": -6.814912019902741
-      },
       {
        "date": "2024-10-01",
        "value": -4.799051488152317
@@ -1566,17 +1558,19 @@
       {
        "date": "2026-09-01",
        "value": 20.35411471321695
+      },
+      {
+       "date": "2026-11-01",
+       "value": 14.067198785868861
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.6994559458195493
+      "mom": -4.558241254332051
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "位於近 24 期的第 96 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 75 百分位",
      "source_label": "BLS API CUSR0000SA0E",
      "unit": "%",
      "decimals": null,
@@ -1587,17 +1581,13 @@
     },
     "cpi_housing": {
      "name": "居住",
-     "value": 3.3239942878238615,
-     "value_fmt": "3.3%",
-     "asof": "2026-09-01",
+     "value": 3.643406212858391,
+     "value_fmt": "3.6%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 4.079195668986846
-      },
       {
        "date": "2024-10-01",
        "value": 4.186571514043158
@@ -1689,17 +1679,19 @@
       {
        "date": "2026-09-01",
        "value": 3.3239942878238615
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.643406212858391
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.33181551279068966
+      "mom": 0.3848256138161865
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "位於近 24 期的第 21 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 50 百分位",
      "source_label": "BLS API CUSR0000SAH",
      "unit": "%",
      "decimals": null,
@@ -1710,17 +1702,13 @@
     },
     "cpi_medical": {
      "name": "醫療",
-     "value": 1.5035768510033076,
-     "value_fmt": "1.5%",
-     "asof": "2026-09-01",
+     "value": 1.6182952864142175,
+     "value_fmt": "1.6%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 3.256394078753022
-      },
       {
        "date": "2024-10-01",
        "value": 3.3068809533770116
@@ -1812,17 +1800,19 @@
       {
        "date": "2026-09-01",
        "value": 1.5035768510033076
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1.6182952864142175
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.3384057702479071
+      "mom": -0.0344147395811345
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "連續 4 期走降、創近 24 期新低",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 12 百分位",
      "source_label": "BLS API CUSR0000SAM",
      "unit": "%",
      "decimals": null,
@@ -1833,17 +1823,13 @@
     },
     "cpi_transportation": {
      "name": "交通",
-     "value": 7.766319759113616,
-     "value_fmt": "7.8%",
-     "asof": "2026-09-01",
+     "value": 5.718809396124946,
+     "value_fmt": "5.7%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": -1.1180868944768552
-      },
       {
        "date": "2024-10-01",
        "value": -0.2823426670465645
@@ -1935,17 +1921,19 @@
       {
        "date": "2026-09-01",
        "value": 7.766319759113616
+      },
+      {
+       "date": "2026-11-01",
+       "value": 5.718809396124946
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.3336622483545604
+      "mom": -2.062907875482012
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "位於近 24 期的第 96 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 79 百分位",
      "source_label": "BLS API CUSR0000SAT",
      "unit": "%",
      "decimals": null,
@@ -1956,17 +1944,13 @@
     },
     "cpi_apparel": {
      "name": "服飾",
-     "value": 3.371321113804737,
-     "value_fmt": "3.4%",
-     "asof": "2026-09-01",
+     "value": 3.7828984781965946,
+     "value_fmt": "3.8%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 1.6886863385965567
-      },
       {
        "date": "2024-10-01",
        "value": 0.35574447339155046
@@ -2058,17 +2042,19 @@
       {
        "date": "2026-09-01",
        "value": 3.371321113804737
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.7828984781965946
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.08036529680366389
+      "mom": -0.08249078366244778
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "連續 4 期走降、位於近 24 期的第 79 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 83 百分位",
      "source_label": "BLS API CUSR0000SAA",
      "unit": "%",
      "decimals": null,
@@ -2079,17 +2065,13 @@
     },
     "cpi_education_comm": {
      "name": "教育通訊",
-     "value": 2.31782444436881,
-     "value_fmt": "2.3%",
-     "asof": "2026-09-01",
+     "value": 2.226690497467998,
+     "value_fmt": "2.2%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 0.8835773164612704
-      },
       {
        "date": "2024-10-01",
        "value": 0.748647604327668
@@ -2181,17 +2163,19 @@
       {
        "date": "2026-09-01",
        "value": 2.31782444436881
+      },
+      {
+       "date": "2026-11-01",
+       "value": 2.226690497467998
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.09846317610271438
+      "mom": 0.3582395087001089
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "連續 3 期走升、創近 24 期新高",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 96 百分位",
      "source_label": "BLS API CUSR0000SAE",
      "unit": "%",
      "decimals": null,
@@ -2202,17 +2186,13 @@
     },
     "cpi_other": {
      "name": "其他",
-     "value": 4.146254868960519,
-     "value_fmt": "4.1%",
-     "asof": "2026-09-01",
+     "value": 4.2201143799443175,
+     "value_fmt": "4.2%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 3.5423797431084703
-      },
       {
        "date": "2024-10-01",
        "value": 3.2844239044757195
@@ -2304,17 +2284,19 @@
       {
        "date": "2026-09-01",
        "value": 4.146254868960519
+      },
+      {
+       "date": "2026-11-01",
+       "value": 4.2201143799443175
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.19962467937950645
+      "mom": 0.4826919522443962
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "連續 4 期走降、位於近 24 期的第 67 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 67 百分位",
      "source_label": "BLS API CUSR0000SAG",
      "unit": "%",
      "decimals": null,
@@ -2325,17 +2307,13 @@
     },
     "cpi_supercore": {
      "name": "Super Core（核心服務排除房租）",
-     "value": 3.2223410740370273,
-     "value_fmt": "3.2%",
-     "asof": "2026-09-01",
+     "value": 3.49167225972562,
+     "value_fmt": "3.5%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 70,
-     "new_since": "2026-10-15",
+     "age_days": 11,
+     "new_since": "2026-12-12",
      "history": [
-      {
-       "date": "2024-09-01",
-       "value": 4.42941484194006
-      },
       {
        "date": "2024-10-01",
        "value": 4.530292606234609
@@ -2427,17 +2405,19 @@
       {
        "date": "2026-09-01",
        "value": 3.2223410740370273
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.49167225972562
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.45061207025269834
+      "mom": 0.23316953044403288
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 70 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "位於近 24 期的第 17 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "連續 3 期走升、位於近 24 期的第 46 百分位",
      "source_label": "BLS API CUSR0000SASL2RS",
      "unit": "%",
      "decimals": null,
@@ -2461,7 +2441,7 @@
      "value_fmt": "3.8%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2582,7 +2562,7 @@
      "value_fmt": "3.3%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2703,7 +2683,7 @@
      "value_fmt": "4.4%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2824,7 +2804,7 @@
      "value_fmt": "3.6%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2945,7 +2925,7 @@
      "value_fmt": "3.6%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -3075,7 +3055,7 @@
      "value_fmt": "-6k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -3194,7 +3174,7 @@
      "value_fmt": "-12k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -3313,7 +3293,7 @@
      "value_fmt": "+24k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -3432,7 +3412,7 @@
      "value_fmt": "+17k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -3551,7 +3531,7 @@
      "value_fmt": "-6k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -3670,7 +3650,7 @@
      "value_fmt": "+13k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -3789,7 +3769,7 @@
      "value_fmt": "+8k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -3908,7 +3888,7 @@
      "value_fmt": "-31k",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -4027,7 +4007,7 @@
      "value_fmt": "4.0%",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -4146,7 +4126,7 @@
      "value_fmt": "61.8%",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -4265,7 +4245,7 @@
      "value_fmt": "3.0%",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -4386,7 +4366,7 @@
      "value_fmt": "3.4%",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -4507,7 +4487,7 @@
      "value_fmt": "34.4hrs",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -4626,7 +4606,7 @@
      "value_fmt": "33.8hrs",
      "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-05",
      "history": [
       {
@@ -4754,7 +4734,7 @@
      "value_fmt": "55.4",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -4873,7 +4853,7 @@
      "value_fmt": "56.9",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -4992,7 +4972,7 @@
      "value_fmt": "54.8",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5111,7 +5091,7 @@
      "value_fmt": "54.2",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5230,7 +5210,7 @@
      "value_fmt": "60.2",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5349,7 +5329,7 @@
      "value_fmt": "51.0",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5468,7 +5448,7 @@
      "value_fmt": "42.6",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5587,7 +5567,7 @@
      "value_fmt": "70.2",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5706,7 +5686,7 @@
      "value_fmt": "53.6",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5825,7 +5805,7 @@
      "value_fmt": "52.5",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -5944,7 +5924,7 @@
      "value_fmt": "55.4",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-02",
      "history": [
       {
@@ -6072,7 +6052,7 @@
      "value_fmt": "55.8",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -6191,7 +6171,7 @@
      "value_fmt": "59.4",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -6310,7 +6290,7 @@
      "value_fmt": "61.9",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -6429,7 +6409,7 @@
      "value_fmt": "48.9",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -6548,7 +6528,7 @@
      "value_fmt": "52.9",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -6667,7 +6647,7 @@
      "value_fmt": "58.9",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -6786,7 +6766,7 @@
      "value_fmt": "68.5",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -6905,7 +6885,7 @@
      "value_fmt": "50.5",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -7024,7 +7004,7 @@
      "value_fmt": "56.1",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -7143,7 +7123,7 @@
      "value_fmt": "51.1",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -7262,7 +7242,7 @@
      "value_fmt": "53.8",
      "asof": "2026-11-01",
      "asof_label": "2026 November",
-     "age_days": 9,
+     "age_days": 11,
      "new_since": "2026-12-04",
      "history": [
       {
@@ -7390,7 +7370,7 @@
      "value_fmt": "0.2%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-18",
      "history": [
       {
@@ -7509,7 +7489,7 @@
      "value_fmt": "0.5%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-18",
      "history": [
       {
@@ -7628,7 +7608,7 @@
      "value_fmt": "0.57%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-18",
      "history": [
       {
@@ -7751,7 +7731,7 @@
      "value_fmt": "1.2%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-18",
      "history": [
       {
@@ -7870,7 +7850,7 @@
      "value_fmt": "0.2%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-18",
      "history": [
       {
@@ -7989,7 +7969,7 @@
      "value_fmt": "-0.7%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-18",
      "history": [
       {
@@ -8108,7 +8088,7 @@
      "value_fmt": "0.5%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 40,
+     "age_days": 42,
      "new_since": "2026-11-18",
      "history": [
       {
