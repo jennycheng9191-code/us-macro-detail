@@ -1,5 +1,5 @@
 {
- "build_time": "2026-12-17 10:52",
+ "build_time": "2026-12-18 07:11",
  "summary": {
   "green": 62,
   "yellow": 6,
@@ -2441,7 +2441,7 @@
      "value_fmt": "3.8%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 47,
+     "age_days": null,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2547,7 +2547,8 @@
      },
      "status": "yellow",
      "notes": [
-      "期別結束後已 47 天仍未更新（正常應在 45 天內）"
+      "抓取例外：取得 JSON 失敗 https://apps.bea.gov/api/data/: HTTPSConnectionPool(host='apps.bea.gov', port=443): Read timed out. (read timeout=30)",
+      "本次未取得，沿用 2026-10-01 的前值"
      ],
      "note": "年增 3.8%，高於2%目標 1.8pp；連續 3 期走升、創近 24 期新高",
      "source_label": "BEA NIUnderlyingDetail U20404 L1",
@@ -2564,7 +2565,7 @@
      "value_fmt": "3.3%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 47,
+     "age_days": null,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2670,7 +2671,8 @@
      },
      "status": "yellow",
      "notes": [
-      "期別結束後已 47 天仍未更新（正常應在 45 天內）"
+      "抓取例外：取得 JSON 失敗 https://apps.bea.gov/api/data/: HTTPSConnectionPool(host='apps.bea.gov', port=443): Read timed out. (read timeout=30)",
+      "本次未取得，沿用 2026-10-01 的前值"
      ],
      "note": "年增 3.3%，高於2%目標 1.3pp；連續 3 期走升、創近 24 期新高",
      "source_label": "BEA NIUnderlyingDetail U20404 L374",
@@ -2687,7 +2689,7 @@
      "value_fmt": "4.4%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 47,
+     "age_days": null,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2793,7 +2795,8 @@
      },
      "status": "yellow",
      "notes": [
-      "期別結束後已 47 天仍未更新（正常應在 45 天內）"
+      "抓取例外：取得 JSON 失敗 https://apps.bea.gov/api/data/: HTTPSConnectionPool(host='apps.bea.gov', port=443): Read timed out. (read timeout=30)",
+      "本次未取得，沿用 2026-10-01 的前值"
      ],
      "note": "連續 3 期走升、位於近 24 期的第 96 百分位",
      "source_label": "BEA NIUnderlyingDetail U20404 L2",
@@ -2810,7 +2813,7 @@
      "value_fmt": "3.6%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 47,
+     "age_days": null,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -2916,7 +2919,8 @@
      },
      "status": "yellow",
      "notes": [
-      "期別結束後已 47 天仍未更新（正常應在 45 天內）"
+      "抓取例外：取得 JSON 失敗 https://apps.bea.gov/api/data/: 503 Server Error: Service Unavailable for url: https://apps.bea.gov/api/data/?UserID=505B506A-7732-45AD-A7BB-85CA3DD13957&method=GetData&datasetname=NIUnderlyingDetail&TableName=U20404&Frequency=M&Year=ALL&ResultFormat=JSON",
+      "本次未取得，沿用 2026-10-01 的前值"
      ],
      "note": "連續 3 期走升、位於近 24 期的第 75 百分位",
      "source_label": "BEA NIUnderlyingDetail U20404 L150",
@@ -2933,7 +2937,7 @@
      "value_fmt": "3.6%",
      "asof": "2026-10-01",
      "asof_label": "",
-     "age_days": 47,
+     "age_days": null,
      "new_since": "2026-11-26",
      "history": [
       {
@@ -3039,7 +3043,8 @@
      },
      "status": "yellow",
      "notes": [
-      "期別結束後已 47 天仍未更新（正常應在 45 天內）"
+      "抓取例外：取得 JSON 失敗 https://apps.bea.gov/api/data/: HTTPSConnectionPool(host='apps.bea.gov', port=443): Read timed out. (read timeout=30)",
+      "本次未取得，沿用 2026-10-01 的前值"
      ],
      "note": "連續 3 期走升、位於近 24 期的第 92 百分位",
      "source_label": "derived：BEA名目權重反推（非BEA官方直接數字）",
