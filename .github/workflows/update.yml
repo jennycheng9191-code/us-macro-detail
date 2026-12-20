@@ -44,7 +44,20 @@ jobs:
           BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
-        run: python scripts/build.py
+        # 2026-12-20 踩坑：12/9、12/11、12/19 都是 PR Newswire 暫時抓不到，ISM 22 項整批
+        # 變黃燈、綠燈跌破 50 被下一步防呆擋下，下一次排程就自己恢復。
+        # 改成綠燈不足時等 5 分鐘重抓一次；重抓仍不足，才交給下一步判定失敗。
+        run: |
+          for attempt in 1 2; do
+            python scripts/build.py
+            green=$(python -c "import json;print(json.load(open('data/latest.json',encoding='utf-8'))['summary']['green'])")
+            [ "$green" -ge 50 ] && break
+            if [ "$attempt" -eq 1 ]; then
+              echo "::warning::綠燈只有 $green 項，5 分鐘後重抓一次"
+              git checkout -- data/latest.json
+              sleep 300
+            fi
+          done
 
       - name: 檢查產出是否可用
         # 防呆：如果多數拆項都掛掉（例如金鑰過期），就讓流程失敗並保留舊資料，
