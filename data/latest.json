@@ -1,8 +1,8 @@
 {
- "build_time": "2026-12-23 10:58",
+ "build_time": "2026-12-24 07:52",
  "summary": {
-  "green": 61,
-  "yellow": 7,
+  "green": 67,
+  "yellow": 1,
   "gray": 0
  },
  "indicators": {
@@ -19,7 +19,7 @@
      "value_fmt": "4.3%",
      "asof": "2026-07-01",
      "asof_label": "",
-     "age_days": null,
+     "age_days": 84,
      "new_since": "2026-10-30",
      "history": [
       {
@@ -121,11 +121,8 @@
      ],
      "extras": {},
      "also": {},
-     "status": "yellow",
-     "notes": [
-      "抓取例外：取得 JSON 失敗 https://apps.bea.gov/api/data/: 503 Server Error: Service Unavailable for url: https://apps.bea.gov/api/data/?UserID=505B506A-7732-45AD-A7BB-85CA3DD13957&method=GetData&datasetname=NIPA&TableName=T10101&Frequency=Q&Year=ALL&ResultFormat=JSON",
-      "本次未取得，沿用 2026-07-01 的前值"
-     ],
+     "status": "green",
+     "notes": [],
      "note": "位於近 24 期的第 79 百分位",
      "source_label": "BEA NIPA T10101 L1",
      "unit": "%",
@@ -137,8 +134,8 @@
     },
     "gdp_pce_contrib": {
      "name": "消費貢獻度",
-     "value": 2.78,
-     "value_fmt": "+2.8pp",
+     "value": 2.64,
+     "value_fmt": "+2.6pp",
      "asof": "2026-07-01",
      "asof_label": "",
      "age_days": 84,
@@ -238,14 +235,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": 2.78
+       "value": 2.64
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 +2.78pp，屬成長動能；位於近 24 期的第 79 百分位",
+     "note": "對GDP貢獻 +2.64pp，屬成長動能；位於近 24 期的第 79 百分位",
      "source_label": "BEA NIPA T10102 L2",
      "unit": "pp",
      "decimals": null,
@@ -256,7 +253,7 @@
     },
     "gdp_pce_goods_contrib": {
      "name": "消費－商品貢獻度",
-     "value": 0.98,
+     "value": 0.99,
      "value_fmt": "+1.0pp",
      "asof": "2026-07-01",
      "asof_label": "",
@@ -357,14 +354,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": 0.98
+       "value": 0.99
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 +0.98pp，屬成長動能；位於近 24 期的第 75 百分位",
+     "note": "對GDP貢獻 +0.99pp，屬成長動能；位於近 24 期的第 75 百分位",
      "source_label": "BEA NIPA T10102 L3",
      "unit": "pp",
      "decimals": null,
@@ -375,7 +372,7 @@
     },
     "gdp_pce_durable_contrib": {
      "name": "消費－耐久財貢獻度",
-     "value": 0.3,
+     "value": 0.33,
      "value_fmt": "+0.3pp",
      "asof": "2026-07-01",
      "asof_label": "",
@@ -476,14 +473,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": 0.3
+       "value": 0.33
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 +0.30pp，屬成長動能；位於近 24 期的第 62 百分位",
+     "note": "對GDP貢獻 +0.33pp，屬成長動能；位於近 24 期的第 62 百分位",
      "source_label": "BEA NIPA T10102 L4",
      "unit": "pp",
      "decimals": null,
@@ -494,7 +491,7 @@
     },
     "gdp_pce_nondurable_contrib": {
      "name": "消費－非耐久財貢獻度",
-     "value": 0.68,
+     "value": 0.66,
      "value_fmt": "+0.7pp",
      "asof": "2026-07-01",
      "asof_label": "",
@@ -595,14 +592,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": 0.68
+       "value": 0.66
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 +0.68pp，屬成長動能；位於近 24 期的第 92 百分位",
+     "note": "對GDP貢獻 +0.66pp，屬成長動能；位於近 24 期的第 92 百分位",
      "source_label": "BEA NIPA T10102 L5",
      "unit": "pp",
      "decimals": null,
@@ -613,8 +610,8 @@
     },
     "gdp_pce_services_contrib": {
      "name": "消費－服務貢獻度",
-     "value": 1.8,
-     "value_fmt": "+1.8pp",
+     "value": 1.65,
+     "value_fmt": "+1.6pp",
      "asof": "2026-07-01",
      "asof_label": "",
      "age_days": 84,
@@ -714,14 +711,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": 1.8
+       "value": 1.65
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 +1.80pp，屬成長動能；位於近 24 期的第 75 百分位",
+     "note": "對GDP貢獻 +1.65pp，屬成長動能；位於近 24 期的第 67 百分位",
      "source_label": "BEA NIPA T10102 L6",
      "unit": "pp",
      "decimals": null,
@@ -732,8 +729,8 @@
     },
     "gdp_investment_contrib": {
      "name": "私人投資貢獻度",
-     "value": 3.74,
-     "value_fmt": "+3.7pp",
+     "value": 3.8,
+     "value_fmt": "+3.8pp",
      "asof": "2026-07-01",
      "asof_label": "",
      "age_days": 84,
@@ -833,14 +830,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": 3.74
+       "value": 3.8
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 +3.74pp，屬成長動能；位於近 24 期的第 92 百分位",
+     "note": "對GDP貢獻 +3.80pp，屬成長動能；位於近 24 期的第 92 百分位",
      "source_label": "BEA NIPA T10102 L7",
      "unit": "pp",
      "decimals": null,
@@ -851,8 +848,8 @@
     },
     "gdp_netexports_contrib": {
      "name": "淨出口貢獻度",
-     "value": -3.21,
-     "value_fmt": "-3.2pp",
+     "value": -3.14,
+     "value_fmt": "-3.1pp",
      "asof": "2026-07-01",
      "asof_label": "",
      "age_days": 84,
@@ -952,14 +949,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": -3.21
+       "value": -3.14
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 -3.21pp，拖累整體成長；位於近 24 期的第 8 百分位",
+     "note": "對GDP貢獻 -3.14pp，拖累整體成長；位於近 24 期的第 8 百分位",
      "source_label": "BEA NIPA T10102 L15",
      "unit": "pp",
      "decimals": null,
@@ -970,8 +967,8 @@
     },
     "gdp_government_contrib": {
      "name": "政府支出貢獻度",
-     "value": 0.97,
-     "value_fmt": "+1.0pp",
+     "value": 0.95,
+     "value_fmt": "+0.9pp",
      "asof": "2026-07-01",
      "asof_label": "",
      "age_days": 84,
@@ -1071,14 +1068,14 @@
       },
       {
        "date": "2026-07-01",
-       "value": 0.97
+       "value": 0.95
       }
      ],
      "extras": {},
      "also": {},
      "status": "green",
      "notes": [],
-     "note": "對GDP貢獻 +0.97pp，屬成長動能；位於近 24 期的第 88 百分位",
+     "note": "對GDP貢獻 +0.95pp，屬成長動能；位於近 24 期的第 88 百分位",
      "source_label": "BEA NIPA T10102 L22",
      "unit": "pp",
      "decimals": null,
@@ -2440,17 +2437,13 @@
    "items": {
     "pce_headline": {
      "name": "總PCE",
-     "value": 3.844588778464675,
+     "value": 3.750244054824492,
      "value_fmt": "3.8%",
-     "asof": "2026-10-01",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 53,
-     "new_since": "2026-11-26",
+     "age_days": 22,
+     "new_since": "2026-12-24",
      "history": [
-      {
-       "date": "2024-11-01",
-       "value": 2.4910388371863545
-      },
       {
        "date": "2024-12-01",
        "value": 2.647831800262801
@@ -2529,30 +2522,32 @@
       },
       {
        "date": "2026-07-01",
-       "value": 3.3717869919468013
+       "value": 3.3765149007927153
       },
       {
        "date": "2026-08-01",
-       "value": 3.4551871035691573
+       "value": 3.463046946843873
       },
       {
        "date": "2026-09-01",
-       "value": 3.6692502409855665
+       "value": 3.703732729367326
       },
       {
        "date": "2026-10-01",
-       "value": 3.844588778464675
+       "value": 3.899366147585881
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.750244054824492
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.3175011150336804
+      "mom": 0.05573422307247888
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 53 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "年增 3.8%，高於2%目標 1.8pp；連續 3 期走升、創近 24 期新高",
+     "status": "green",
+     "notes": [],
+     "note": "年增 3.8%，高於2%目標 1.8pp；位於近 24 期的第 92 百分位",
      "source_label": "BEA NIUnderlyingDetail U20404 L1",
      "unit": "%",
      "decimals": null,
@@ -2563,17 +2558,13 @@
     },
     "pce_core": {
      "name": "核心PCE（排除食品能源）",
-     "value": 3.26111744583808,
-     "value_fmt": "3.3%",
-     "asof": "2026-10-01",
+     "value": 3.4130791517159587,
+     "value_fmt": "3.4%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 53,
-     "new_since": "2026-11-26",
+     "age_days": 22,
+     "new_since": "2026-12-24",
      "history": [
-      {
-       "date": "2024-11-01",
-       "value": 2.8740925119269845
-      },
       {
        "date": "2024-12-01",
        "value": 2.9032097701625625
@@ -2652,30 +2643,32 @@
       },
       {
        "date": "2026-07-01",
-       "value": 2.9953388254473134
+       "value": 2.9992956799062886
       },
       {
        "date": "2026-08-01",
-       "value": 3.0470761018903003
+       "value": 3.0557617295453365
       },
       {
        "date": "2026-09-01",
-       "value": 3.1424294942492548
+       "value": 3.180242634315422
       },
       {
        "date": "2026-10-01",
-       "value": 3.26111744583808
+       "value": 3.3200959383478112
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.4130791517159587
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.29252495627400954
+      "mom": 0.24583862939255852
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 53 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "年增 3.3%，高於2%目標 1.3pp；連續 3 期走升、創近 24 期新高",
+     "status": "green",
+     "notes": [],
+     "note": "年增 3.4%，高於2%目標 1.4pp；連續 4 期走升、創近 24 期新高",
      "source_label": "BEA NIUnderlyingDetail U20404 L374",
      "unit": "%",
      "decimals": null,
@@ -2686,17 +2679,13 @@
     },
     "pce_goods": {
      "name": "商品",
-     "value": 4.445344408637353,
-     "value_fmt": "4.4%",
-     "asof": "2026-10-01",
+     "value": 3.7696551368006093,
+     "value_fmt": "3.8%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 53,
-     "new_since": "2026-11-26",
+     "age_days": 22,
+     "new_since": "2026-12-24",
      "history": [
-      {
-       "date": "2024-11-01",
-       "value": -0.5126244634820143
-      },
       {
        "date": "2024-12-01",
        "value": -0.13585418317672016
@@ -2775,30 +2764,32 @@
       },
       {
        "date": "2026-07-01",
-       "value": 3.3352093164206176
+       "value": 3.338672669812537
       },
       {
        "date": "2026-08-01",
-       "value": 3.5818056035973767
+       "value": 3.583535108958835
       },
       {
        "date": "2026-09-01",
-       "value": 3.9484786389544224
+       "value": 3.950200609577603
       },
       {
        "date": "2026-10-01",
-       "value": 4.445344408637353
+       "value": 4.473779447498583
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.7696551368006093
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.39840307457839064
+      "mom": -0.5567193969285511
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 53 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "連續 3 期走升、位於近 24 期的第 96 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "位於近 24 期的第 83 百分位",
      "source_label": "BEA NIUnderlyingDetail U20404 L2",
      "unit": "%",
      "decimals": null,
@@ -2809,17 +2800,13 @@
     },
     "pce_services": {
      "name": "服務",
-     "value": 3.575305240936344,
-     "value_fmt": "3.6%",
-     "asof": "2026-10-01",
+     "value": 3.7431477691974413,
+     "value_fmt": "3.7%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 53,
-     "new_since": "2026-11-26",
+     "age_days": 22,
+     "new_since": "2026-12-24",
      "history": [
-      {
-       "date": "2024-11-01",
-       "value": 3.91609960967243
-      },
       {
        "date": "2024-12-01",
        "value": 3.9635145613993172
@@ -2898,30 +2885,32 @@
       },
       {
        "date": "2026-07-01",
-       "value": 3.3893445406049993
+       "value": 3.393871714969121
       },
       {
        "date": "2026-08-01",
-       "value": 3.3990988890309604
+       "value": 3.410381580629873
       },
       {
        "date": "2026-09-01",
-       "value": 3.5437414164459113
+       "value": 3.592522270335996
       },
       {
        "date": "2026-10-01",
-       "value": 3.575305240936344
+       "value": 3.6411818869167556
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.7431477691974413
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.28121851693472255
+      "mom": 0.3344240034092394
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 53 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "連續 3 期走升、位於近 24 期的第 75 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "連續 4 期走升、位於近 24 期的第 96 百分位",
      "source_label": "BEA NIUnderlyingDetail U20404 L150",
      "unit": "%",
      "decimals": null,
@@ -2932,17 +2921,13 @@
     },
     "pce_core_services_ex_housing": {
      "name": "核心服務排除房租（近似計算）",
-     "value": 3.637974896836127,
-     "value_fmt": "3.6%",
-     "asof": "2026-10-01",
+     "value": 3.8447973059153373,
+     "value_fmt": "3.8%",
+     "asof": "2026-11-01",
      "asof_label": "",
-     "age_days": 53,
-     "new_since": "2026-11-26",
+     "age_days": 22,
+     "new_since": "2026-12-24",
      "history": [
-      {
-       "date": "2024-11-01",
-       "value": 3.683894059339332
-      },
       {
        "date": "2024-12-01",
        "value": 3.7699746075450014
@@ -3021,30 +3006,32 @@
       },
       {
        "date": "2026-07-01",
-       "value": 3.4400323367660857
+       "value": 3.4459537404796015
       },
       {
        "date": "2026-08-01",
-       "value": 3.5084748170135294
+       "value": 3.522269294092517
       },
       {
        "date": "2026-09-01",
-       "value": 3.63332063168309
+       "value": 3.7000267279328813
       },
       {
        "date": "2026-10-01",
-       "value": 3.637974896836127
+       "value": 3.725029346236175
+      },
+      {
+       "date": "2026-11-01",
+       "value": 3.8447973059153373
       }
      ],
      "extras": {},
      "also": {
-      "mom": 0.2706246279365443
+      "mom": 0.3624979826759356
      },
-     "status": "yellow",
-     "notes": [
-      "期別結束後已 53 天仍未更新（正常應在 45 天內）"
-     ],
-     "note": "連續 3 期走升、位於近 24 期的第 92 百分位",
+     "status": "green",
+     "notes": [],
+     "note": "連續 4 期走升、創近 24 期新高",
      "source_label": "derived：BEA名目權重反推（非BEA官方直接數字）",
      "unit": "%",
      "decimals": null,
