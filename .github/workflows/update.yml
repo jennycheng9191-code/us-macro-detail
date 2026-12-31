@@ -44,35 +44,21 @@ jobs:
           BEA_API_KEY: ${{ secrets.BEA_API_KEY }}
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
-        # 2026-12-20 踩坑：12/9、12/11、12/19 都是 PR Newswire 暫時抓不到，ISM 22 項整批
-        # 變黃燈、綠燈跌破 50 被下一步防呆擋下，下一次排程就自己恢復。
-        # 改成綠燈不足時等 5 分鐘重抓一次；重抓仍不足，才交給下一步判定失敗。
+        # ISM 以外的綠燈不足時等 5 分鐘重抓一次；仍不足才交給下一步判定失敗。
+        # ISM 被 PR Newswire 擋（403）時不重抓：同一台 runner 的 IP 重試也一樣被擋，
+        # 沿用前值即可，連續多天抓不到由最後的「檢查 ISM」回報。
         run: |
-          for attempt in 1 2; do
+          python scripts/build.py
+          if ! python scripts/check_output.py gate; then
+            echo "::warning::綠燈不足，5 分鐘後重抓一次"
+            git checkout -- data/latest.json
+            sleep 300
             python scripts/build.py
-            green=$(python -c "import json;print(json.load(open('data/latest.json',encoding='utf-8'))['summary']['green'])")
-            [ "$green" -ge 50 ] && break
-            if [ "$attempt" -eq 1 ]; then
-              echo "::warning::綠燈只有 $green 項，5 分鐘後重抓一次"
-              git checkout -- data/latest.json
-              sleep 300
-            fi
-          done
+          fi
 
       - name: 檢查產出是否可用
-        # 防呆：如果多數拆項都掛掉（例如金鑰過期），就讓流程失敗並保留舊資料，
-        # 不要把一份幾乎全空的 latest.json 推上去。67項中綠燈低於50判定異常。
-        run: |
-          python - <<'PY'
-          import json, sys
-          d = json.load(open("data/latest.json", encoding="utf-8"))
-          s = d["summary"]
-          total = sum(s.values())
-          print(f"綠燈 {s['green']} / 黃燈 {s['yellow']} / 未取得 {s['gray']}（共 {total}）")
-          if s["green"] < 50:
-              print("::error::綠燈少於 50 項，判定抓取異常，中止更新以保留上一版資料")
-              sys.exit(1)
-          PY
+        # 防呆：ISM 以外多數拆項都掛掉（例如金鑰過期）就失敗並保留舊資料
+        run: python scripts/check_output.py gate
 
       - name: 同步一份到 site/data 供網頁讀取
         run: cp data/latest.json site/data/latest.json
@@ -123,6 +109,10 @@ jobs:
           done
           echo "::warning::部署觸發 3 次皆失敗，但資料已提交；請手動補跑 pages.yml 或等下次排程"
 
+      - name: 檢查 ISM 是否連續多天抓不到
+        # 放在提交與部署之後：其他指標已經上線，這裡失敗只是為了寄信通知
+        run: python scripts/check_output.py ism
+
       - name: 失敗時開 issue 通知
         # 2026-08-12 踩坑：排程失敗沒有任何通知，是「剛好想更新」才發現網站停在舊資料。
         # 開 issue 與留言 GitHub 都會寄信，不必另接 Slack／webhook。
@@ -139,7 +129,7 @@ jobs:
             "**時間**：$(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M') 台北" \
             "**log**：$RUN_URL" \
             "" \
-            "資料未更新，網站仍停在上一版。修好後手動補跑一次 update workflow 即可。" \
+            "若失敗在「檢查 ISM」：其他指標已更新，只有 ISM 停在舊值。其他步驟失敗：資料可能未更新。修好後手動補跑一次 update workflow 即可。" \
             "處理完請把這張 issue 關掉——還開著的話，之後的失敗只會累積留言不會另開新張。")
           existing=$(gh issue list --state open --label automation-failure --limit 50 \
             --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -1)

@@ -78,6 +78,7 @@ def build_item(item: dict, m: dict, previous: dict, today: str) -> dict:
         old = previous[item_id]
         notes.append(f"本次未取得，沿用 {old.get('asof', '—')} 的前值")
         res = {"ok": True, "value": old["value"], "asof": old.get("asof", ""),
+               "asof_label": old.get("asof_label", ""),
                "history": old.get("history", []), "extras": old.get("extras", {}),
                "also": old.get("also", {}), "source_label": old.get("source_label", ""),
                "raw_latest": old.get("value")}
@@ -117,6 +118,15 @@ def build_item(item: dict, m: dict, previous: dict, today: str) -> dict:
         "group": item.get("group", ""),
         "in_composite": item.get("in_composite"),
     }
+
+
+def ism_blocked_since(out_indicators: dict, previous: str, today: str) -> str:
+    """ISM 過半沿用前值時，回傳最早抓不到的日期；抓到了就清空。"""
+    items = [i for gid in ("ism_mfg", "ism_svc")
+             for i in out_indicators.get(gid, {}).get("items", {}).values()]
+    missing = sum(i["status"] == "gray" or any(n.startswith("本次未取得") for n in i["notes"])
+                  for i in items)
+    return (previous or today) if items and missing * 2 >= len(items) else ""
 
 
 def main() -> int:
@@ -159,6 +169,8 @@ def main() -> int:
     out = {
         "build_time": datetime.now(TPE).strftime("%Y-%m-%d %H:%M"),
         "summary": tally,
+        "ism_blocked_since": ism_blocked_since(
+            out_indicators, prev_out.get("ism_blocked_since", ""), today),
         "indicators": out_indicators,
     }
     write_json(DATA / "latest.json", out)
