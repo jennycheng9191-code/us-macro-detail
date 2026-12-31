@@ -1,10 +1,11 @@
 {
- "build_time": "2026-12-31 08:39",
+ "build_time": "2026-12-31 18:24",
  "summary": {
   "green": 67,
   "yellow": 1,
   "gray": 0
  },
+ "ism_blocked_since": "",
  "indicators": {
   "gdp": {
    "name": "GDP",
